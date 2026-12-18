@@ -5,7 +5,11 @@ DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,ipapi.co
 DOMAIN-SUFFIX,ipapi.is
 DOMAIN-SUFFIX,ipwho.is
+DOMAIN,api.ipinfo.es
 # direct sites
+DOMAIN,favicon.im
+DOMAIN,a.favicon.im
+DOMAIN,devolutions.net
 DOMAIN-SUFFIX,http.cat
 DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,sony.tv
